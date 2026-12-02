@@ -21,7 +21,7 @@ Each column is named `<metric>_<delta>`, where `delta` is the window size in blo
 | `ttv` | Total transferred value: raw sum of all transfers, no netting |
 | `asp` | Cumulative wealth gain: net balance per address, sum of the positive balances |
 | `mre` | Max reorg exposure: net balance per address as in `asp`, evaluated on every suffix of the window that starts at an epoch boundary (from the full window down to the current epoch alone); the value is the largest of these gains |
-`ttv_1` is the plain per-block volume. Because an `mre` window counts epochs, it holds a varying number of blocks: `mre_32` covers only the running epoch, so expect a sawtooth along the epoch boundaries.
+| `ttv_1` | is the plain per-block volume. Because an `mre` window counts epochs, it holds a varying number of blocks: `mre_32` covers only the running epoch, so expect a sawtooth along the epoch boundaries.
 
 ## Reading the marginals
 
